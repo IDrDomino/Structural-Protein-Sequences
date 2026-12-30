@@ -1,0 +1,7 @@
+numpy
+pandas
+seaborn
+matplotlib
+missingno
+scikit-learn
+category-encoders
